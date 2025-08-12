@@ -1,0 +1,47 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather app</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main">
+        <div class="search">
+            <input class="input" type="text" placeholder="Enter city name" spellcheck="false">
+            <button class="btn"> <img src="/images/search.png" alt=""></button>
+        </div>
+
+        <div class="error">
+            <p class="wrong">Invalid city name!</p>
+        </div>
+
+        <div class="weather">
+            <div class="img">
+                <img class="myImg" src="/images/clouds.png" alt="">
+                <h1 class="temp"></h1>
+                <h2 class="city"></h2>
+            </div>
+
+            <div class="details">
+                <div class="col">
+                    <img src="/images/humidity.png" alt="">
+                </div>
+                <p><span class="humidity"></span>  <br>
+               Humidity </p>
+
+                <div class="col">
+                    <img src="/images/wind.png" alt="">
+                </div>
+                <p><span class="wind"></span> <br> Wind speed</p>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
